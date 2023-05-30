@@ -24,8 +24,3 @@ and intuitive use.
     * [Help]
 
 * **The Grid**
-
-    
-
-[[members limit=20]]
-[[download_button]]
